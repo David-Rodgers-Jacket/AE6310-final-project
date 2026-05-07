@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local environments and temp installs
+.venv/
+.tmp/
+external/
+
+# Amigo generated build artifacts
+_amigo_build/
+doubletrack_racecar_*.cpp
+doubletrack_racecar_*.h
+doubletrack_racecar_*.pyd
+doubletrack_opt_data.json
+
+# Generated project outputs and reports
+outputs/
+*.docx
+*.pdf
+*.zip
